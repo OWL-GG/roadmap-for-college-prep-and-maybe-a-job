@@ -1,0 +1,55 @@
+{
+  "dependencies": [
+    {
+      "from": "HTML",
+      "to": "CSS",
+      "reason": "CSS styles semantic HTML structure."
+    },
+    {
+      "from": "CSS",
+      "to": "JavaScript",
+      "reason": "Interactive pages need markup and layout first."
+    },
+    {
+      "from": "JavaScript",
+      "to": "React",
+      "reason": "React state and components sit on JavaScript fundamentals."
+    },
+    {
+      "from": "React",
+      "to": "Next.js",
+      "reason": "Next.js adds routing, server rendering, and deployment patterns."
+    },
+    {
+      "from": "JavaScript",
+      "to": "Node.js",
+      "reason": "Backend JavaScript uses the same language in a server context."
+    },
+    {
+      "from": "Node.js",
+      "to": "Databases",
+      "reason": "APIs become useful when they persist data."
+    },
+    {
+      "from": "React",
+      "to": "TypeScript",
+      "reason": "TypeScript makes larger React apps safer to change."
+    }
+  ],
+  "roadmapEdges": [
+    ["p0", "p1"],
+    ["p1", "p2"],
+    ["p2", "p3"],
+    ["p3", "p4"],
+    ["p4", "p5"],
+    ["p4", "p6"],
+    ["p6", "p7"],
+    ["p5", "p8"],
+    ["p6", "p8"],
+    ["p5", "p9"],
+    ["p8", "p9"],
+    ["p5", "p10"],
+    ["p6", "p10"],
+    ["p7", "p10"]
+  ]
+}

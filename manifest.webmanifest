@@ -1,0 +1,16 @@
+{
+  "name": "Technical Mastery OS",
+  "short_name": "Mastery OS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "description": "A calm minimalist technical operating system with isolated mastery tracks, planner, notes, analytics, and portfolio proof.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='32' fill='%2309090b'/%3E%3Cpath d='M52 98l30-30 10 10-20 20 20 20-10 10-30-30zm88 0l-30 30-10-10 20-20-20-20 10-10 30 30z' fill='%235b8fff'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

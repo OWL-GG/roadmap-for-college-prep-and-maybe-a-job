@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" data-theme="system" data-motion="full">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Technical Mastery OS</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app" class="shell">
+    <header class="topbar" aria-label="Roadmap overview">
+      <button class="icon-btn mobile-menu" type="button" data-mobile-menu aria-label="Open navigation">
+        <i class="ti ti-menu-2" aria-hidden="true"></i>
+      </button>
+      <div class="mark" aria-hidden="true"><i class="ti ti-code"></i></div>
+      <div>
+        <p class="eyebrow">Independent mastery tracks</p>
+        <h1>Technical Mastery OS</h1>
+        <p class="lead">A calm operating system for long-term learning: track progress, plan the next block, and keep each roadmap cleanly separated.</p>
+      </div>
+      <div class="top-actions">
+        <button class="btn ghost" type="button" data-theme-cycle>
+          <i class="ti ti-sun-moon" aria-hidden="true"></i><span>Theme</span>
+        </button>
+        <button class="btn ghost" type="button" data-command-open>
+          <i class="ti ti-command" aria-hidden="true"></i><span>Ctrl K</span>
+        </button>
+      </div>
+      <aside class="progress-card" aria-label="Roadmap progress">
+        <div class="progress-row">
+          <div class="progress-circle" id="progressCircle" style="--progress:0%">
+            <strong id="progressText">0%</strong>
+          </div>
+          <div>
+            <span>Roadmap progress</span>
+            <strong id="progressDetail">0 of 0</strong>
+            <span id="phaseHint">Loading...</span>
+          </div>
+        </div>
+      </aside>
+    </header>
+
+    <div class="status-strip" aria-live="polite">
+      <span><i class="ti ti-device-floppy" aria-hidden="true"></i> <span id="autosaveState">Saved</span></span>
+      <div id="notificationRail"></div>
+    </div>
+
+    <div class="app-layout">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <nav id="desktopNav" class="nav-list"></nav>
+        <section class="side-note">
+          <p class="eyebrow">Keyboard</p>
+          <p><kbd>Ctrl</kbd>/<kbd>Cmd</kbd> + <kbd>K</kbd> opens commands. <kbd>/</kbd> focuses search.</p>
+        </section>
+      </aside>
+
+      <main id="main" class="content" tabindex="-1">
+        <section class="pane" id="pane-overview" aria-label="Today's tasks"></section>
+        <section class="pane" id="pane-roadmap" aria-label="Roadmap"></section>
+        <section class="pane" id="pane-planner" aria-label="Planner"></section>
+        <section class="pane" id="pane-tracks" aria-label="Learning tracks"></section>
+        <section class="pane" id="pane-projects" aria-label="Projects"></section>
+        <section class="pane" id="pane-analytics" aria-label="Analytics"></section>
+        <section class="pane" id="pane-graph" aria-label="Graphs"></section>
+        <section class="pane" id="pane-resources" aria-label="Resources"></section>
+        <section class="pane" id="pane-research" aria-label="Research"></section>
+        <section class="pane" id="pane-fitness" aria-label="Fitness"></section>
+        <section class="pane" id="pane-settings" aria-label="Settings"></section>
+      </main>
+    </div>
+  </div>
+
+  <nav id="mobileNav" class="mobile-bottom-nav" aria-label="Mobile navigation"></nav>
+  <input id="backupInput" type="file" accept="application/json" hidden>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="commandPalette" hidden></div>
+  <div id="focusOverlay" hidden></div>
+  <div id="onboarding" hidden></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

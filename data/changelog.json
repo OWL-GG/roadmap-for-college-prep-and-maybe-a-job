@@ -1,0 +1,29 @@
+{
+  "version": "5.0.0",
+  "released": "2026-05-25",
+  "entries": [
+    {
+      "type": "Added",
+      "items": [
+        "Added modular AI/ML, cybersecurity, and fitness tracks.",
+        "Added verified resource database, research items, trust rankings, and concept links.",
+        "Added progressive Beginner, Builder, and Advanced mode navigation."
+      ]
+    },
+    {
+      "type": "Added",
+      "items": [
+        "Separated roadmap content into JSON and markdown notes.",
+        "Added autosaved notes, planner, projects, analytics, graph view, command palette, and PWA support.",
+        "Added storage abstraction prepared for future Supabase or Firebase sync."
+      ]
+    },
+    {
+      "type": "Changed",
+      "items": [
+        "Rebuilt the single-file prototype into a modular app structure.",
+        "Preserved the quiet minimalist visual language while improving accessibility and responsive navigation."
+      ]
+    }
+  ]
+}

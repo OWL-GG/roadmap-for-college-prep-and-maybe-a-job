@@ -1,0 +1,207 @@
+{
+  "dailySystems": [
+    {
+      "id": "daily",
+      "title": "Every Day",
+      "icon": "ti-sun",
+      "note": "The minimum, even on low-energy days.",
+      "items": [
+        {
+          "id": "d1",
+          "title": "One Pomodoro",
+          "text": "25 minutes with phone outside the room."
+        },
+        {
+          "id": "d2",
+          "title": "Ten lines of real code",
+          "text": "Typed by you. Broken code still counts."
+        },
+        {
+          "id": "d3",
+          "title": "One sentence learned",
+          "text": "Write what became clearer today."
+        },
+        {
+          "id": "d4",
+          "title": "Tomorrow's task",
+          "text": "One specific task before sleeping."
+        }
+      ]
+    },
+    {
+      "id": "weekly",
+      "title": "Every Week",
+      "icon": "ti-calendar-week",
+      "note": "Small public proof that you are practicing.",
+      "items": [
+        {
+          "id": "w1",
+          "title": "Finish one section",
+          "text": "Complete one primary-resource section fully."
+        },
+        {
+          "id": "w2",
+          "title": "Push one commit",
+          "text": "Any real project progress on GitHub."
+        },
+        {
+          "id": "w3",
+          "title": "Revise old material",
+          "text": "30 minutes from 2-4 weeks ago."
+        },
+        {
+          "id": "w4",
+          "title": "Build one tiny thing",
+          "text": "A page, feature, API route or solved problem."
+        }
+      ]
+    },
+    {
+      "id": "monthly",
+      "title": "Every Month",
+      "icon": "ti-calendar-month",
+      "note": "Enough distance to see real growth.",
+      "items": [
+        {
+          "id": "m1",
+          "title": "Complete one roadmap slice",
+          "text": "A topic finished with practice, not just watched."
+        },
+        {
+          "id": "m2",
+          "title": "Keep one live URL",
+          "text": "At least one deployed project by month 6."
+        },
+        {
+          "id": "m3",
+          "title": "Solve 12 problems",
+          "text": "Three easy coding problems per week."
+        },
+        {
+          "id": "m4",
+          "title": "Compare to 30 days ago",
+          "text": "Read old code and write what improved."
+        }
+      ]
+    }
+  ],
+  "checkins": [
+    {
+      "id": "night",
+      "title": "End Of Every Day",
+      "icon": "ti-moon",
+      "items": [
+        {
+          "id": "n1",
+          "q": "Did I do one focused Pomodoro?",
+          "a": "If no, name the exact blocker and make tomorrow smaller."
+        },
+        {
+          "id": "n2",
+          "q": "Did I type real code today?",
+          "a": "Watching tutorials does not count. A tiny broken attempt does."
+        },
+        {
+          "id": "n3",
+          "q": "What did I learn in one sentence?",
+          "a": "Clear writing exposes unclear learning."
+        },
+        {
+          "id": "n4",
+          "q": "What is tomorrow's first task?",
+          "a": "Make it specific enough that you can start in 30 seconds."
+        }
+      ]
+    },
+    {
+      "id": "sunday",
+      "title": "Sunday Review",
+      "icon": "ti-calendar-week",
+      "items": [
+        {
+          "id": "s1",
+          "q": "How many daily floors did I hit this week?",
+          "a": "Five or more is solid. Below four means the system needs adjustment."
+        },
+        {
+          "id": "s2",
+          "q": "Did GitHub show progress?",
+          "a": "One commit is enough. Public consistency compounds."
+        },
+        {
+          "id": "s3",
+          "q": "Can I explain this week's topic out loud?",
+          "a": "If not, rebuild one tiny example from memory."
+        },
+        {
+          "id": "s4",
+          "q": "What distracted me most?",
+          "a": "Name a specific app, time or trigger so it can be changed."
+        }
+      ]
+    },
+    {
+      "id": "month",
+      "title": "Monthly Review",
+      "icon": "ti-calendar-month",
+      "items": [
+        {
+          "id": "mo1",
+          "q": "Did I finish the topic I planned?",
+          "a": "If no, carry only the smallest unfinished part into next month."
+        },
+        {
+          "id": "mo2",
+          "q": "Do I have a live project link?",
+          "a": "Localhost does not count for portfolio proof."
+        },
+        {
+          "id": "mo3",
+          "q": "Was I building enough?",
+          "a": "Aim for more building and debugging than passive watching."
+        },
+        {
+          "id": "mo4",
+          "q": "What changed compared with 30 days ago?",
+          "a": "Look at old code. You will usually find proof of growth."
+        }
+      ]
+    }
+  ],
+  "reflectionPrompts": [
+    "What broke today, and what did the error teach me?",
+    "Which idea became clearer after writing code?",
+    "What should I revise 3 days from now?",
+    "What would make tomorrow's first 10 minutes easier?"
+  ],
+  "deploymentChecklist": [
+    "README includes problem, stack, screenshots, setup, and live link",
+    "Environment variables are documented without exposing secrets",
+    "Responsive layout is checked on mobile and desktop",
+    "Error and empty states are visible and understandable",
+    "Live deployment link and GitHub repo are added to the project tracker"
+  ],
+  "profileChecklist": [
+    "GitHub profile has pinned projects with clear READMEs",
+    "LinkedIn headline says the role you are aiming for",
+    "Portfolio has GitHub and live links for each project",
+    "Resume is one page, ATS-safe, and project-led",
+    "About section explains what you are learning and building"
+  ],
+  "dsaTracks": [
+    "Arrays and strings",
+    "Hash maps and sets",
+    "Two pointers",
+    "Stack and queue",
+    "Binary search",
+    "Trees basics",
+    "Recursion basics"
+  ],
+  "interviewTracks": [
+    "Explain one project architecture",
+    "Debug a small JavaScript snippet",
+    "Answer HTTP and REST basics",
+    "Explain auth and database choices",
+    "Practice behavioral stories with STAR"
+  ]
+}

@@ -1,0 +1,2645 @@
+{
+  "version": "1.0.0",
+  "projects": [
+    {
+      "id": "proj-fs-001",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Personal Readme Site",
+      "summary": "Build a responsive personal homepage using semantic HTML and custom CSS properties to showcase your profile.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Fully responsive design adapting to mobile and desktop viewports",
+        "Semantic HTML tags used throughout (header, main, section, footer)",
+        "Zero external frameworks used: complete with vanilla CSS styling"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-002",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Dynamic Quote Generator",
+      "summary": "Create an interactive page that displays random tech quotes on click, with an option to copy the text.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Store quotes in a local array and pick a random one on click",
+        "Implement a 'Copy to Clipboard' button with visual success feedback",
+        "Add a CSS transition to fade the quote text in and out smoothly"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-003",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "CSS Grid Gridzilla",
+      "summary": "Design a complex masonry layout grid for images using CSS Grid, proving mastery over rows, columns, and spans.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Implement a responsive masonry grid of varying photo sizes",
+        "Hover effects that zoom images and show caption overlays",
+        "Grid shifts columns dynamically using CSS Media Queries"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-004",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Recipe Binder",
+      "summary": "Develop a static, organized recipe book website with clean side navigation and layout sections.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Left navigation with anchors linking to specific recipe cards",
+        "Use clean CSS Flexbox structures to align ingredient checklists",
+        "Print stylesheet optimized to hide sidebars and show clear text"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-005",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Markdown Previewer",
+      "summary": "Construct a simple single-page web app where entering markdown on the left outputs parsed HTML on the right.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Real-time rendering of text inputs into HTML output sections",
+        "Support basic formatting like headers, code blocks, and bold text",
+        "Sanitize HTML strings before injecting them into the DOM"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-006",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Product Landing Page",
+      "summary": "Design a clean product showcase page with a navbar, product grid, pricing cards, and a signup form.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Fixed-to-top navigation bar that remains visible during scrolling",
+        "Use forms with email format validation checks",
+        "Add dynamic CSS scroll-behavior: smooth for header links"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-007",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Tribute Landing Page",
+      "summary": "Create a static tribute page dedicated to a tech innovator, featuring a detailed timeline block.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Centered responsive main image card with proper ratio bounds",
+        "Clean, timeline list with bold dates and aligned paragraphs",
+        "External reference links opening safely in new tabs"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-008",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Pomodoro Desktop Clock",
+      "summary": "Develop a standard 25/5-minute work timer utilizing Javascript timer ticks and audio notifications.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Start, Pause, and Reset options with ticking timer display",
+        "Audio beep warning when state switches between work and break",
+        "Page title updates dynamically to show remaining time"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-009",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Simple Todo Checklist",
+      "summary": "Build a task checklist using localStorage to persist items across page reloads.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Create, read, and delete items from an active array",
+        "Persist and reload checklist items in localStorage",
+        "Checkbox clicks apply visual strikethrough transition styles"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-010",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Color Palette Mixer",
+      "summary": "Create a hex-code mixer tool that displays generated colors and allows quick clipboard copying.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Generate arrays of random hex values on spacebar clicks",
+        "Display color panels showing text hex codes dynamically",
+        "Add keypress listeners to lock individual color rows"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-011",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Counter Counter",
+      "summary": "A simple numeric counter app with increment, decrement, and reset actions featuring visual state alerts.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Change text numbers on button trigger clicks",
+        "Add red highlight color for negative values, green for positive",
+        "Limit increment bounds to prevent screen overflow"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-012",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Digital Business Card",
+      "summary": "Design a small virtual profile card containing links, biography, and hover transitions.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Compact layout centered on mobile screens using flexbox",
+        "Social link buttons with subtle lift transitions on hover",
+        "Profile image optimized with circular crop bounds"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-013",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Tip Calculator",
+      "summary": "Build a calculation utility that computes tip values and splits totals across guest counts.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Accept inputs for bill amount, tip percentages, and split counts",
+        "Validate inputs to reject negative numbers or zeroes",
+        "Update total-per-person displays dynamically in real-time"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-014",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Accordion FAQ Card",
+      "summary": "Create an interactive FAQ list where questions toggle descriptive text panels via CSS/JS.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Toggle paragraph visibility on clicking FAQ headers",
+        "Smooth transitions sliding open text panels height-wise",
+        "Rotate plus/minus icons on state changes"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-015",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Random Password Generator",
+      "summary": "Develop a password builder that outputs custom keys based on length and symbols options.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Sliders selecting password lengths from 8 to 64 chars",
+        "Checkboxes choosing letters, digits, and special characters",
+        "Copy button displaying quick success notifications"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-016",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Basic Landing Page",
+      "summary": "Build a responsive static landing page for a service featuring a header hero grid.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Hero section with dynamic side-by-side flex layouts",
+        "Three-column product feature layout folding on mobile",
+        "Clean footer displaying legal details and contacts"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-017",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Interactive Rating Component",
+      "summary": "Design a small card component allowing users to submit ratings and view thank-you success states.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Select number ratings dynamically with visual active states",
+        "Submit trigger swapping active card view to thank-you screen",
+        "Display selected rating value in a highlighted badge"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-018",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Static Profile Page",
+      "summary": "Design a portfolio resume page displaying projects, education, and skill tags.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Clean left column showing profile photo and biography block",
+        "Right column detailing job histories and project grids",
+        "Add skill chips using flex-wrap structures"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-019",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p3",
+      "title": "Bouncing Ball Animation",
+      "summary": "Implement keyframe properties in CSS to animate bouncing objects over structured terrains.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Create infinite CSS keyframe loops for vertical movement",
+        "Add squash-and-stretch shapes at bounce boundaries",
+        "Support user speed toggles via simple class changes"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-020",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p3",
+      "title": "Unit Converter Tool",
+      "summary": "A numeric tool that converts weights, lengths, or temperatures across systems.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Dropdown selecting target units (e.g. Celsius to Fahrenheit)",
+        "Instantly parse numbers and display outputs on keypress",
+        "Handle validation checks preventing negative absolute temperatures"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-021",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p3",
+      "title": "Launch Countdown Timer",
+      "summary": "Design a launch countdown clock displaying days, hours, minutes, and seconds.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Compute remaining offset time to a targeted launch date",
+        "Flip card layout structures utilizing CSS transitions",
+        "Trigger finished state banner when timer hits zero"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-022",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p3",
+      "title": "Survey Form Creator",
+      "summary": "Create an expansive customer feedback form checking validations on text, options, and radio inputs.",
+      "tech": ["HTML5", "CSS3"],
+      "deliverables": [
+        "Group input targets cleanly in HTML fieldset wrappers",
+        "Apply custom focus styles to borders on interactive states",
+        "Add native warning prompts on missing required inputs"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-023",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p3",
+      "title": "Analog Clock Interface",
+      "summary": "A virtual analog clock where hand angles align to current time ticks via CSS transforms.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Compute hour, minute, second hand degrees dynamically",
+        "Apply transition-timing-function for authentic ticks",
+        "Align hands layout to center-axis marker"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-024",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p3",
+      "title": "Note Taking Scratchpad",
+      "summary": "Build a browser writing notepad that auto-saves inputs on keypresses to localStorage.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Auto-persist typed inputs in background threads",
+        "Include dynamic word-count and character-count boards",
+        "Add a button to export drafts as plain text files"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-025",
+      "trackId": "fullstack",
+      "difficulty": "beginner",
+      "phaseId": "p3",
+      "title": "Rock Paper Scissors Web",
+      "summary": "A clean game implementation validating player and computer selections with visual score boards.",
+      "tech": ["HTML5", "CSS3", "JavaScript"],
+      "deliverables": [
+        "Generate random choices for computer actions on clicks",
+        "Evaluate rules and update scoreboards dynamically",
+        "Add fade-in success/failure displays after matches"
+      ],
+      "milestone": "Frontend Foundations"
+    },
+    {
+      "id": "proj-fs-026",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "React Task Planner",
+      "summary": "Develop a React task manager allowing filter categories, priorities, and description edits.",
+      "tech": ["React", "CSS3", "Tailwind CSS"],
+      "deliverables": [
+        "Manage active lists via clean state handlers",
+        "Create custom task filters for Priority levels",
+        "Keep list items responsive and styled with Tailwind"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-027",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "GitHub User Searcher",
+      "summary": "A dashboard querying the GitHub Users API and showing stats cards, repo lists, and clean error views.",
+      "tech": ["React", "Fetch API", "Tailwind CSS"],
+      "deliverables": [
+        "Fetch data from endpoints using search parameters",
+        "Handle 404/Network errors with custom UI state warnings",
+        "Toggle loading skeletons while resolving API promises"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-028",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Weather Forecast Hub",
+      "summary": "Query open APIs to display current temperatures, wind speeds, and a 5-day forecast list.",
+      "tech": ["React", "API Integration"],
+      "deliverables": [
+        "Parse coordinates from query text to fetch weather metrics",
+        "Render weather condition icons dynamically (rain, clouds, sun)",
+        "Convert metrics between metric and imperial scales"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-029",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Expense Tracker API",
+      "summary": "Construct a RESTful backend API using Express to manage monthly budget and expense databases.",
+      "tech": ["Node.js", "Express", "PostgreSQL"],
+      "deliverables": [
+        "Implement CRUD routes for category and budget resources",
+        "Validate input parameter schemas (e.g. amount is positive number)",
+        "Aggregate summaries using database SQL functions"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-030",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "RESTful Snippets Manager",
+      "summary": "Build a secure code snippets backend API allowing users to post, retrieve, and filter snippets.",
+      "tech": ["Node.js", "Express", "Prisma"],
+      "deliverables": [
+        "API endpoints handling text inputs safely",
+        "Filter results using optional query parameters",
+        "Format output returns as standard JSON patterns"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-031",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Postgres Contacts DB",
+      "summary": "Write a relational database layout storing contacts, grouping them, and joining addresses.",
+      "tech": ["PostgreSQL", "SQL Scripts"],
+      "deliverables": [
+        "Create schemas showing Primary/Foreign Key relations",
+        "Write join queries returning contact cards with groups",
+        "Build indexes to improve search speed on email columns"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-032",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Authentication Boilerplate",
+      "summary": "Secure backend APIs using hashed passwords, secure cookies, and JWT validations.",
+      "tech": ["Node.js", "bcryptjs", "jsonwebtoken"],
+      "deliverables": [
+        "Hash passwords safely before DB insertion",
+        "Generate JWT packages sent via secure HttpOnly cookies",
+        "Verify tokens in middleware layers to secure endpoints"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-033",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Redux Shopping Cart",
+      "summary": "A complex React frontend managing shopping cart state globally with persistent actions.",
+      "tech": ["React", "Redux Toolkit"],
+      "deliverables": [
+        "Sync cart numbers globally across distinct panels",
+        "Adjust quantities and compute total price updates",
+        "Persist selections in local memory blocks"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-034",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "E-commerce Product Board",
+      "summary": "Create a responsive store layout displaying items with client-side price range filters.",
+      "tech": ["React", "Tailwind CSS"],
+      "deliverables": [
+        "Sort products by price, rating, or release date",
+        "Add pagination controls to handle large datasets",
+        "Visual feedback triggers when item is added to cart"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-035",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Dev.to Clone (Frontend)",
+      "summary": "Recreate the layout of Dev.to showing article cards, filters sidebars, and comments.",
+      "tech": ["React", "Tailwind CSS"],
+      "deliverables": [
+        "Implement complex grid structures mirroring Dev.to's layout",
+        "Add interactive comments section using recursive lists",
+        "Toggle dark mode theme states using tailwind classes"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-036",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p6",
+      "title": "Chat Room with Socket.io",
+      "summary": "Build a real-time chat app allowing users to join rooms and send messages instantly.",
+      "tech": ["Node.js", "Express", "Socket.io"],
+      "deliverables": [
+        "Establish active WebSocket connections to broker messages",
+        "Assign messages to targeted channel segments",
+        "Display user joining and typing notification states"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-037",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p6",
+      "title": "Markdown Blog Engine",
+      "summary": "Build an Express server that parses local markdown files and serves them as HTML blog pages.",
+      "tech": ["Node.js", "Express", "marked"],
+      "deliverables": [
+        "Read markdown files from local folders dynamically",
+        "Parse front-matter details to catalog titles and dates",
+        "Cache rendered pages to optimize response speeds"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-038",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p6",
+      "title": "SQL Query Workbench",
+      "summary": "A React web app displaying a mock SQL editor, data tables, and schema visualizations.",
+      "tech": ["React", "Tailwind CSS"],
+      "deliverables": [
+        "Run predefined SQL inputs and render visual tables",
+        "Create structural diagrams showing relational keys",
+        "Export database results as CSV data strings"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-039",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p6",
+      "title": "URL Shortener Microservice",
+      "summary": "A backend service hashing destination URLs and redirecting queries to target sites.",
+      "tech": ["Node.js", "Express", "PostgreSQL"],
+      "deliverables": [
+        "Accept full URLs and generate short base62 keys",
+        "Verify hashes and redirect queries via HTTP 302 redirects",
+        "Track click metrics and device headers in logs"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-040",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p6",
+      "title": "Movie Database Dashboard",
+      "summary": "A React dashboard displaying movie posters, rankings, and details queried from external TMDB APIs.",
+      "tech": ["React", "API Fetch"],
+      "deliverables": [
+        "Query movie collections using page offsets",
+        "Open popup cards showing summaries, casts, and ratings",
+        "Implement search filters with debounce delay hooks"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-041",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Quiz Application Builder",
+      "summary": "A React app managing step-wise quiz questions, showing timelines, and presenting scores.",
+      "tech": ["React", "State Hooks"],
+      "deliverables": [
+        "Validate selections and calculate running final scores",
+        "Show progress bars detail matching current question position",
+        "Lock inputs once selections are confirmed"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-042",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Habit Dashboard UI",
+      "summary": "Build a tracking calendar dashboard displaying completions, statistics, and graphs.",
+      "tech": ["React", "Recharts"],
+      "deliverables": [
+        "Toggle check states on month-grid matrices",
+        "Render charts showing monthly consistency trends",
+        "Save settings automatically in localStorage"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-043",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Job Board Filter System",
+      "summary": "Create a job filter interface displaying search tags, locations, and salary range sliders.",
+      "tech": ["React", "Tailwind CSS"],
+      "deliverables": [
+        "Refine job listings dynamically when check boxes change",
+        "Combine queries across text, dropdown, and slider inputs",
+        "Highlight tags matching active user requirements"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-044",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Collaborative Whiteboard",
+      "summary": "Build a canvas drawer app pushing drawing strokes to other viewers in real-time.",
+      "tech": ["React", "Socket.io", "HTML5 Canvas"],
+      "deliverables": [
+        "Draw custom coordinate lines on mouse drags",
+        "Emit drawing points across room sockets",
+        "Support options for color selections and stroke sizes"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-045",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "File Upload Server",
+      "summary": "Construct an Express API saving user uploads, processing sizes, and returning URLs.",
+      "tech": ["Node.js", "Multer", "Sharp"],
+      "deliverables": [
+        "Restrict uploads to specific sizes and file formats",
+        "Resize photos to standardized bounds using Sharp",
+        "Export unique secure file paths in responses"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-046",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Real-Time Poll System",
+      "summary": "Create an API and client showing poll questions and plotting votes in real-time.",
+      "tech": ["Node.js", "React", "Socket.io"],
+      "deliverables": [
+        "Update database vote tallies on submit events",
+        "Emit counts to clients to refresh visual progress bars",
+        "Block voters based on session checks"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-047",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Cryptocurrency Tracker",
+      "summary": "Query public APIs to render real-time crypto prices, charts, and percent shifts.",
+      "tech": ["React", "CoinGecko API"],
+      "deliverables": [
+        "Sync price values at regular interval cycles",
+        "Plot changes on interactive line charts",
+        "Verify search inputs using simple list lookups"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-048",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Recipe Finder with External API",
+      "summary": "Create a React client matching entered ingredients to recipes from external providers.",
+      "tech": ["React", "Spoonacular API"],
+      "deliverables": [
+        "Translate array strings into formatted API queries",
+        "Highlight missing ingredients in recipe details",
+        "Allow users to bookmark favorite cards to local storage"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-049",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Interactive Kanban Board",
+      "summary": "Build a multi-column Kanban board allowing drag-and-drop task relocations.",
+      "tech": ["React", "react-beautiful-dnd"],
+      "deliverables": [
+        "Adjust list indices on drop completion events",
+        "Limit operations to prevent drop failures outside columns",
+        "Persist changes immediately in active databases"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-050",
+      "trackId": "fullstack",
+      "difficulty": "intermediate",
+      "phaseId": "p7",
+      "title": "Multi-Step Signup Wizard",
+      "summary": "A complex multi-view signup form with robust validation, reviews, and success pages.",
+      "tech": ["React", "React Hook Form"],
+      "deliverables": [
+        "Enforce specific password complexity constraints",
+        "Retain state values when moving back and forth through tabs",
+        "Verify final inputs before executing submit requests"
+      ],
+      "milestone": "Dynamic Web & Backend API"
+    },
+    {
+      "id": "proj-fs-051",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p8",
+      "title": "Next.js Collaborative Docs",
+      "summary": "Design a real-time collaborative document editor using Next.js, websockets, and rich-text packages.",
+      "tech": ["Next.js", "TypeScript", "Yjs", "WebSockets"],
+      "deliverables": [
+        "Enable concurrent editing with conflict-free replicated data types",
+        "Display active user cursors and names on editor panels",
+        "Save documents to PostgreSQL using prisma transaction queries"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-052",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p8",
+      "title": "Real-Time Dev Dashboard",
+      "summary": "Build a central dashboard for developer metrics tracking GitHub commits, PRs, and build pipelines.",
+      "tech": ["Next.js", "OAuth", "GitHub API", "Recharts"],
+      "deliverables": [
+        "Secure profile integrations using GitHub OAuth packages",
+        "Fetch repository actions using octokit SDK queries",
+        "Plot commit trends on responsive charting layouts"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-053",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p8",
+      "title": "Supabase SaaS Platform",
+      "summary": "Create a subscription portal integrating Supabase Database, Auth, Storage, and Stripe Payments.",
+      "tech": ["Next.js", "Supabase", "Stripe", "Tailwind CSS"],
+      "deliverables": [
+        "Secure pages using Supabase route middleware checks",
+        "Listen to Stripe webhook events to update user memberships",
+        "Enable file uploads directly to Supabase Storage buckets"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-054",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p8",
+      "title": "Hackathon Pitch Platform",
+      "summary": "A platform for hackathon teams to submit pitches, vote on submissions, and view team boards.",
+      "tech": ["Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
+      "deliverables": [
+        "Allow team captains to create projects and invite members",
+        "Implement real-time voting limits to secure voting processes",
+        "Support markdown attachments detailing pitch structures"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-055",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p8",
+      "title": "Multi-Tenant Task Board",
+      "summary": "Build a task system partitioning workspaces by tenant subdomains or IDs.",
+      "tech": ["Next.js", "Prisma", "PostgreSQL", "Tailwind CSS"],
+      "deliverables": [
+        "Identify and fetch task cards based on subdomain headers",
+        "Implement RBAC checking user roles within workspaces",
+        "Maintain isolated databases or row-level tenant security"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-056",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p9",
+      "title": "Serverless API Gateway",
+      "summary": "Build an API router using Vercel serverless functions checking rate limits and routing requests.",
+      "tech": ["Next.js", "Redis", "Serverless Functions"],
+      "deliverables": [
+        "Verify API tokens using fast Redis key reads",
+        "Block requests exceeding rate limits per minute",
+        "Forward approved requests to target database layers"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-057",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p9",
+      "title": "GraphQL Blog Platform",
+      "summary": "Construct a full blog site utilizing GraphQL queries, mutations, and sub-schema models.",
+      "tech": ["Next.js", "Apollo Server", "GraphQL", "PostgreSQL"],
+      "deliverables": [
+        "Define strict GraphQL type schemas for articles and users",
+        "Write resolver functions fetching database details securely",
+        "Optimize requests using client cache layers"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-058",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p9",
+      "title": "CI/CD Deployment Dashboard",
+      "summary": "Design a deployment portal connecting to webhooks to trigger build scripts and render logs.",
+      "tech": ["Next.js", "Node.js", "Docker", "Socket.io"],
+      "deliverables": [
+        "Spawn terminal build scripts from node subprocesses",
+        "Pipe compilation outputs to browser views via WebSockets",
+        "Isolate builds inside sandbox container runtimes"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-059",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p9",
+      "title": "Video Conferencing Portal",
+      "summary": "Develop a video chat app connecting peer-to-peer streams using WebRTC APIs.",
+      "tech": ["Next.js", "WebRTC", "Socket.io", "PeerJS"],
+      "deliverables": [
+        "Establish WebRTC peer links using room signaling servers",
+        "Render camera streams in responsive grid layouts",
+        "Allow users to toggle audio/video inputs"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-060",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p9",
+      "title": "Distributed Event Scheduler",
+      "summary": "Design an event processor executing tasks at targeted time milestones.",
+      "tech": ["Node.js", "Redis BullMQ", "PostgreSQL"],
+      "deliverables": [
+        "Enqueue tasks with delay offsets using BullMQ queues",
+        "Process tasks in dedicated worker threads",
+        "Log completion parameters in database audit tables"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-061",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p10",
+      "title": "Full-Stack Portfolio Generator",
+      "summary": "Build a SaaS app generating customized portfolio sites for developers based on GitHub data.",
+      "tech": ["Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
+      "deliverables": [
+        "Import projects and bio details directly from GitHub profiles",
+        "Allow developers to customize landing page layouts",
+        "Deploy portfolios under distinct subdomain routes"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-062",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p10",
+      "title": "E-commerce Checkout Pipeline",
+      "summary": "Design a high-reliability cart checkout pipeline integrating transactions and stocks.",
+      "tech": ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
+      "deliverables": [
+        "Run updates inside PostgreSQL atomic transactions",
+        "Roll back transaction balances on payment failures",
+        "Validate pricing details on secure server nodes"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-063",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p10",
+      "title": "Microservices Auth Server",
+      "summary": "Construct a centralized auth server issuing tokens and verifying user identities.",
+      "tech": ["Node.js", "Express", "Redis", "jsonwebtoken"],
+      "deliverables": [
+        "Distribute OAuth tokens with secure sign signatures",
+        "Manage blacklist tokens in Redis cache pools",
+        "Verify credentials across tenant subdomains"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-064",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p10",
+      "title": "Analytics Auditing Portal",
+      "summary": "Create an event dashboard displaying user activity clicks and performance metrics.",
+      "tech": ["Next.js", "ClickHouse", "PostgreSQL"],
+      "deliverables": [
+        "Ingest event beacons via serverless function nodes",
+        "Query millions of action logs using ClickHouse",
+        "Plot event data on interactive real-time line charts"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-fs-065",
+      "trackId": "fullstack",
+      "difficulty": "advanced",
+      "phaseId": "p10",
+      "title": "Real-Time Auction Portal",
+      "summary": "Build a bidding app showing auction items and processing live user bids.",
+      "tech": ["Next.js", "Redis", "PostgreSQL", "Socket.io"],
+      "deliverables": [
+        "Process bid operations inside fast Redis lists",
+        "Broadcast updated bid amounts using active WebSockets",
+        "Close listings and charge users on timer completion"
+      ],
+      "milestone": "Full Stack Mastery Capstone"
+    },
+    {
+      "id": "proj-ai-001",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Python Log Parser",
+      "summary": "Write a Python script that parses server log files to count status codes and report errors.",
+      "tech": ["Python", "os", "sys"],
+      "deliverables": [
+        "Open and read large files line-by-line",
+        "Extract details using regular expressions",
+        "Export counts to a structured CSV file"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-002",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "NumPy Matrix Playground",
+      "summary": "Implement common linear algebra formulas like matrix multiplication using NumPy.",
+      "tech": ["Python", "NumPy"],
+      "deliverables": [
+        "Implement dot products and matrix multiplications",
+        "Find matrix inverses and eigenvalues",
+        "Avoid using nested loops by writing vectorized code"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-003",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Pandas Data Cleaner",
+      "summary": "Load a dirty CSV file into Pandas to handle missing values, formatting errors, and outliers.",
+      "tech": ["Python", "Pandas"],
+      "deliverables": [
+        "Identify and fill missing values using column medians",
+        "Detect and filter out outliers using interquartile range (IQR)",
+        "Parse date strings into unified datetime objects"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-004",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "CSV Statistics Compiler",
+      "summary": "Build a CLI tool that reads a CSV dataset and prints statistical summaries.",
+      "tech": ["Python", "Pandas", "argparse"],
+      "deliverables": [
+        "Accept CLI parameters specifying files and targets",
+        "Calculate mean, median, skewness, and kurtosis metrics",
+        "Print formatted tables directly to the command line"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-005",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Matplotlib Trend Plotter",
+      "summary": "Create line, bar, and scatter charts analyzing sample data trends over time.",
+      "tech": ["Python", "Matplotlib", "Seaborn"],
+      "deliverables": [
+        "Plot multi-line charts with legends and custom colors",
+        "Export high-resolution images suitable for reports",
+        "Format date axes with readable intervals"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-006",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "GitHub Stats Scraper",
+      "summary": "Write a script that scrapes public repository stats from GitHub to compile user activity.",
+      "tech": ["Python", "requests", "BeautifulSoup"],
+      "deliverables": [
+        "Scrape HTML tables and extract key metrics",
+        "Handle rate limits with exponential backoff delays",
+        "Save scraped profiles to a structured JSON file"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-007",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Data Quality Auditor",
+      "summary": "Build a check script that scans files and generates health reports.",
+      "tech": ["Python", "Pandas"],
+      "deliverables": [
+        "Count null values, duplicates, and format violations",
+        "Validate range checks on numeric columns",
+        "Export data health audits in Markdown format"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-008",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Interactive CLI Directory",
+      "summary": "A command-line tool that catalogs and queries local data files.",
+      "tech": ["Python", "argparse"],
+      "deliverables": [
+        "Accept arguments to list, add, or search directories",
+        "Parse configurations using YAML format layouts",
+        "Handle missing arguments with helpful command line instructions"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-009",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Regex Email Filter",
+      "summary": "Write a script that scans documents to extract and validate email addresses.",
+      "tech": ["Python", "re"],
+      "deliverables": [
+        "Define regex strings matching standard email profiles",
+        "Isolate email addresses from raw text documents",
+        "Remove duplicates and export the cleaned list"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-010",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Simple Matrix Algebra Lib",
+      "summary": "Write custom matrix functions from scratch without using linear algebra libraries.",
+      "tech": ["Python"],
+      "deliverables": [
+        "Write algorithms for matrix addition and transpositions",
+        "Implement nested-loop matrix multiplications",
+        "Validate dimension compatibility before calculations"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-011",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Data Profiler Report",
+      "summary": "Generate a descriptive statistics summary report from an input dataset.",
+      "tech": ["Python", "Pandas"],
+      "deliverables": [
+        "Generate summary tables detailing range, standard deviation, and quartile limits",
+        "Calculate correlation matrices for numeric metrics",
+        "Write findings directly into a formatted HTML file"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-012",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Excel Sheet Merger",
+      "summary": "Merge data across multiple Excel worksheets based on matching keys.",
+      "tech": ["Python", "pandas", "openpyxl"],
+      "deliverables": [
+        "Ingest data from varying worksheets dynamically",
+        "Perform SQL-like joins using matching key parameters",
+        "Save consolidated records in a single workbook"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-013",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "JSON Configuration Checker",
+      "summary": "Write a script that validates nested JSON config files against a predefined template schema.",
+      "tech": ["Python", "json"],
+      "deliverables": [
+        "Parse nested JSON parameters into memory dictionaries",
+        "Ensure all required key parameters are present",
+        "Check that variable types match expected types"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-014",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Weather Trends Plotter",
+      "summary": "Download weather stats and plot variations over years.",
+      "tech": ["Python", "Pandas", "Matplotlib"],
+      "deliverables": [
+        "Compute moving average indicators for temperature trends",
+        "Plot variables using twin-y axes layouts",
+        "Add visual annotations highlights for extreme metrics"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-015",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Web Page Link Checker",
+      "summary": "Build a link checking crawler identifying 404 links on a website.",
+      "tech": ["Python", "requests", "BeautifulSoup"],
+      "deliverables": [
+        "Extract link tags from web pages recursively",
+        "Query links to verify status code returns",
+        "List dead links in a clean console log report"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-016",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Movie Rating Aggregator",
+      "summary": "Compile movie reviews, standardizing indices, and computing averages.",
+      "tech": ["Python", "Pandas"],
+      "deliverables": [
+        "Import records from diverse CSV sources",
+        "Map values to a unified 5-star metric system",
+        "Group records by genre to print average ratings"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-017",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Housing Price EDA",
+      "summary": "Analyze housing price datasets, generating correlation charts and distributions.",
+      "tech": ["Python", "Seaborn", "Pandas"],
+      "deliverables": [
+        "Plot histogram charts showing price distribution properties",
+        "Build correlation matrices highlighting key variables",
+        "Create scatter plots showing relationship to square footage"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-018",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Salary Data Normalizer",
+      "summary": "Standardize salary records across varying currencies and pay intervals.",
+      "tech": ["Python", "Pandas"],
+      "deliverables": [
+        "Convert currencies to USD using exchange rates",
+        "Normalize payment schedules to annual rates",
+        "Identify and log values with incomplete info"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-019",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Student Grade Analyzer",
+      "summary": "Create summaries of student score metrics, calculating averages and passing rates.",
+      "tech": ["Python", "Pandas"],
+      "deliverables": [
+        "Compute final grades using weight percentage rules",
+        "Count distribution of letter grades",
+        "Generate summary charts showing passing rates"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-020",
+      "trackId": "ai-ml",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Basic Stock MA Calculator",
+      "summary": "A script calculating stock price moving averages to spot trends.",
+      "tech": ["Python", "Pandas", "Matplotlib"],
+      "deliverables": [
+        "Compute 50-day and 200-day rolling averages",
+        "Spot crossovers signaling trend shifts",
+        "Plot stock prices with overlaid moving average lines"
+      ],
+      "milestone": "Math & Data Wrangling"
+    },
+    {
+      "id": "proj-ai-021",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "House Price Predictor",
+      "summary": "Train a regression model predicting home prices using geographic and size metrics.",
+      "tech": ["Python", "scikit-learn", "Pandas"],
+      "deliverables": [
+        "Clean features using standard scaling transforms",
+        "Train linear regression and random forest models",
+        "Report R-squared and Mean Absolute Error (MAE) scores"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-022",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Customer Churn Classifier",
+      "summary": "Train classification models predicting whether a subscriber is likely to churn.",
+      "tech": ["Python", "scikit-learn", "Pandas"],
+      "deliverables": [
+        "Encode categorical values using one-hot encoders",
+        "Tune decision thresholds to optimize Recall score",
+        "Plot ROC curves showing AUC metrics"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-023",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Spam Email Detector",
+      "summary": "Build a classifier processing text strings and identifying spam indicators.",
+      "tech": ["Python", "scikit-learn", "NLTK"],
+      "deliverables": [
+        "Convert email text to TF-IDF vector matrices",
+        "Train Naive Bayes classifiers to categorize inputs",
+        "Plot confusion matrices to check error rates"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-024",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Credit Risk Evaluator",
+      "summary": "Evaluate loan default risks based on user demographic and credit parameters.",
+      "tech": ["Python", "scikit-learn", "Pandas"],
+      "deliverables": [
+        "Handle imbalanced labels using class weighting",
+        "Train Gradient Boosting classifiers (XGBoost/LightGBM)",
+        "Check precision-recall curves to minimize default rates"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-025",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Iris Flowers Clustering",
+      "summary": "Group flower samples into cluster profiles without using category labels.",
+      "tech": ["Python", "scikit-learn"],
+      "deliverables": [
+        "Use K-Means algorithms to group multi-dimension inputs",
+        "Find the optimal number of clusters using the elbow method",
+        "Plot cluster groupings using 2D scatter charts"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-026",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Digit Recognizer Model",
+      "summary": "Build a classifier that identifies handwritten numbers (MNIST dataset).",
+      "tech": ["Python", "scikit-learn", "SVM"],
+      "deliverables": [
+        "Rescale pixel values to 0-1 ranges",
+        "Train Support Vector Machine (SVM) models",
+        "Print classification reports showing score metrics"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-027",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Anomaly Detection in Logs",
+      "summary": "Isolate anomalous server actions using unsupervised isolation models.",
+      "tech": ["Python", "scikit-learn", "Isolation Forest"],
+      "deliverables": [
+        "Train Isolation Forest models on parsed server logs",
+        "Tune contamination levels to minimize false alarms",
+        "Highlight anomalous logs in alerts summaries"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-028",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Song Recommendation Engine",
+      "summary": "A model suggesting songs based on musical feature similarity.",
+      "tech": ["Python", "scikit-learn", "Pandas"],
+      "deliverables": [
+        "Calculate cosine similarities across song parameters",
+        "Accept a song ID and output top recommendations",
+        "Optimize search queries using matrix checks"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-029",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Movie Sentiment Classifier",
+      "summary": "A model classifying movie reviews as positive or negative.",
+      "tech": ["Python", "scikit-learn", "NLTK"],
+      "deliverables": [
+        "Preprocess text by removing stop words and lemmatizing",
+        "Train Logistic Regression models on bag-of-words inputs",
+        "Verify model predictions on custom text inputs"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-030",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Time Series Sales Forecaster",
+      "summary": "Forecast monthly product sales using historical purchase data.",
+      "tech": ["Python", "statsmodels", "prophet"],
+      "deliverables": [
+        "Decompose data into trend and seasonal cycles",
+        "Train ARIMA or Prophet forecasting models",
+        "Plot prediction bounds showing variance offsets"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-031",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "PyTorch Neural Net Classifier",
+      "summary": "Build a custom multi-layer perceptron in PyTorch to classify tabular data.",
+      "tech": ["Python", "PyTorch"],
+      "deliverables": [
+        "Inherit custom layers from torch.nn.Module",
+        "Write explicit training loops with backpropagation updates",
+        "Plot cross-entropy loss reductions over epochs"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-032",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "CNN Image Classifier",
+      "summary": "Train a Convolutional Neural Network in PyTorch to classify images (CIFAR-10).",
+      "tech": ["Python", "PyTorch", "torchvision"],
+      "deliverables": [
+        "Build pipelines loading and resizing images",
+        "Stack Conv2d, MaxPool2d, and Linear network layers",
+        "Monitor model accuracy and loss metrics on validation sets"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-033",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "RNN Text Generator",
+      "summary": "Train a Recurrent Neural Network to generate text character-by-character.",
+      "tech": ["Python", "PyTorch"],
+      "deliverables": [
+        "Vectorize text files to map characters to tensor indexes",
+        "Build neural networks using LSTM or GRU layers",
+        "Implement temperature controls to adjust output randomness"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-034",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Feature Selection Pipeline",
+      "summary": "Build an automated feature selection script evaluating model importances.",
+      "tech": ["Python", "scikit-learn"],
+      "deliverables": [
+        "Filter variables using correlation thresholds",
+        "Implement recursive feature elimination (RFE)",
+        "Compare model accuracy scores before and after reductions"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-035",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Model Hyperparameter Tuner",
+      "summary": "Search parameter spaces to find optimal configurations for ML models.",
+      "tech": ["Python", "scikit-learn", "optuna"],
+      "deliverables": [
+        "Set up GridSearch or Optuna optimization trials",
+        "Track hyperparameter runs on visual dashboards",
+        "Save best parameters to a JSON configuration file"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-036",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "A/B Testing Analyzer",
+      "summary": "Evaluate significance test metrics for website user conversion stats.",
+      "tech": ["Python", "scipy", "Pandas"],
+      "deliverables": [
+        "Run statistical t-tests or chi-squared test scripts",
+        "Verify p-value levels against significance criteria",
+        "Compute statistical power and confidence interval ranges"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-037",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Dimensionality Reducer (PCA)",
+      "summary": "Use Principal Component Analysis to reduce high-dimension inputs down to 2D projections.",
+      "tech": ["Python", "scikit-learn", "Matplotlib"],
+      "deliverables": [
+        "Normalize features to standard scale bounds",
+        "Decompose data components and compute explained variance ratios",
+        "Plot scatter layouts highlighting project features"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-038",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Fraud Detection System",
+      "summary": "Build credit card transaction fraud classifiers using isolation features.",
+      "tech": ["Python", "scikit-learn", "imblearn"],
+      "deliverables": [
+        "Handle severe class imbalances using SMOTE up-sampling",
+        "Train Random Forest or XGBoost classification models",
+        "Report recall and precision scores on fraud classes"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-039",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Wine Quality Regression",
+      "summary": "Model wine quality metrics based on chemical profiles.",
+      "tech": ["Python", "scikit-learn"],
+      "deliverables": [
+        "Verify linearity and outliers using scatter plots",
+        "Train Support Vector Regression (SVR) models",
+        "Compute Root Mean Squared Error (RMSE) metrics"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-040",
+      "trackId": "ai-ml",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Medical Diagnosis Classifier",
+      "summary": "Train a model classifying patient diagnostics as benign or malignant.",
+      "tech": ["Python", "scikit-learn", "Pandas"],
+      "deliverables": [
+        "Clean missing metrics using imputers",
+        "Train Logistic Regression and decision tree classifiers",
+        "Verify model accuracy and F1 score criteria"
+      ],
+      "milestone": "Classical ML & PyTorch Models"
+    },
+    {
+      "id": "proj-ai-041",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p5",
+      "title": "RAG Semantic Search Q&A",
+      "summary": "Build a Retrieval-Augmented Generation (RAG) system answering questions based on PDF text.",
+      "tech": ["Python", "LangChain", "OpenAI API", "ChromaDB"],
+      "deliverables": [
+        "Extract text from PDFs and split it into overlapping chunks",
+        "Generate semantic embeddings and index them in ChromaDB",
+        "Query LLMs using relevant retrieved document contexts"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-042",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p5",
+      "title": "Hugging Face Text Summarizer",
+      "summary": "Use Hugging Face transformers to build a text summarizer CLI tool.",
+      "tech": ["Python", "transformers", "PyTorch"],
+      "deliverables": [
+        "Load pre-trained translation or summarization pipelines",
+        "Tokenize long input text documents safely",
+        "Export clean summary strings directly to text files"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-043",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p5",
+      "title": "FastAPI Inference API",
+      "summary": "Wrap PyTorch or Scikit-Learn model predictions in a FastAPI server.",
+      "tech": ["Python", "FastAPI", "Uvicorn", "Pydantic"],
+      "deliverables": [
+        "Define request and response schemas using Pydantic",
+        "Load models in memory once on server startup",
+        "Deploy endpoints accepting features and returning classifications"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-044",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p5",
+      "title": "Dockerized ML Service",
+      "summary": "Package an ML model and FastAPI server into a reproducible Docker container.",
+      "tech": ["Python", "Docker", "FastAPI"],
+      "deliverables": [
+        "Write a multi-stage Dockerfile containing models",
+        "Optimize image size by using lightweight base runtimes",
+        "Verify build deployments by running local containers"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-045",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p5",
+      "title": "Model Performance Tracker",
+      "summary": "Build a tracking dashboard that monitors and logs real-time model metrics.",
+      "tech": ["Python", "prometheus", "Grafana"],
+      "deliverables": [
+        "Expose prediction counts and latency via metrics endpoints",
+        "Configure Prometheus to scrape metrics at intervals",
+        "Build Grafana dashboards showing latency indicators"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-046",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p5",
+      "title": "Vector DB Embeddings Pipeline",
+      "summary": "Build a pipeline generating embeddings and indexing them in a vector database.",
+      "tech": ["Python", "SentenceTransformers", "Pinecone"],
+      "deliverables": [
+        "Convert text segments to vector float arrays",
+        "Establish connections to create index schemas in Pinecone",
+        "Perform similarity checks returning closest text segments"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-047",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p5",
+      "title": "Fine-tuned Transformer Model",
+      "summary": "Fine-tune a pre-trained Hugging Face transformer model on custom text data.",
+      "tech": ["Python", "transformers", "PyTorch", "datasets"],
+      "deliverables": [
+        "Format custom datasets into training features",
+        "Configure Hugging Face Trainer options with decay limits",
+        "Evaluate precision metrics on validation sets"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-048",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "MLOps Pipeline with MLflow",
+      "summary": "Create an automated pipeline tracking metrics, parameters, and model artifacts with MLflow.",
+      "tech": ["Python", "MLflow", "scikit-learn"],
+      "deliverables": [
+        "Log parameters and scores during training runs",
+        "Save serialized model objects directly to MLflow registries",
+        "Query registry indexes to fetch active production models"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-049",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Image Segmentation API",
+      "summary": "Deploy a deep learning image segmentation model (e.g. U-Net) behind an API.",
+      "tech": ["Python", "PyTorch", "FastAPI"],
+      "deliverables": [
+        "Preprocess uploaded images into normalized tensors",
+        "Run models to generate mask coordinate predictions",
+        "Return colored mask layouts in API responses"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-050",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Real-Time Object Detector",
+      "summary": "Implement a real-time object detection pipeline using YOLO.",
+      "tech": ["Python", "OpenCV", "YOLO"],
+      "deliverables": [
+        "Process local video files frame-by-frame",
+        "Draw bounding box coordinates around detected classes",
+        "Add confidence percentage indicators to boxes"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-051",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Semantic PDF Reader",
+      "summary": "Build a portal querying research documents using natural language questions.",
+      "tech": ["Python", "sentence-transformers", "FAISS"],
+      "deliverables": [
+        "Index document paragraphs using vector libraries",
+        "Perform fast semantic search queries on matching vectors",
+        "Highlight original text segments in output results"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-052",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Autonomous Chatbot Agent",
+      "summary": "Build a chatbot agent using LangChain to query databases and resolve user requests.",
+      "tech": ["Python", "LangChain", "SQLAlchemy"],
+      "deliverables": [
+        "Bind DB tools allowing agents to query databases",
+        "Manage conversational memory contexts across runs",
+        "Limit agent actions to prevent infinite loops"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-053",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Speech to Text Converter",
+      "summary": "Deploy a speech-to-text pipeline utilizing Whisper models.",
+      "tech": ["Python", "Whisper", "FastAPI"],
+      "deliverables": [
+        "Ingest uploaded audio files securely",
+        "Transcribe speech inputs into text formats",
+        "Add automatic language detection indicator metrics"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-054",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Data Drift Monitor",
+      "summary": "Write a script that monitors incoming feature statistics to alert on data drift.",
+      "tech": ["Python", "evidently", "Pandas"],
+      "deliverables": [
+        "Compare incoming data distributions against reference benchmarks",
+        "Calculate Kolmogorov-Smirnov drift metrics",
+        "Trigger warnings when drift scores exceed thresholds"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-ai-055",
+      "trackId": "ai-ml",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Text to Image Prompt System",
+      "summary": "Build a portal generating photos from text prompts using Stable Diffusion.",
+      "tech": ["Python", "diffusers", "PyTorch", "FastAPI"],
+      "deliverables": [
+        "Load pre-trained Stable Diffusion models onto GPU runtimes",
+        "Process input prompts and generate output image vectors",
+        "Serve output files directly in HTTP returns"
+      ],
+      "milestone": "LLM Engineering & MLOps Pipelines"
+    },
+    {
+      "id": "proj-cy-001",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Port Scanner (Socket)",
+      "summary": "Build a network scanner using Python sockets to identify open ports on a target IP.",
+      "tech": ["Python", "Sockets", "argparse"],
+      "deliverables": [
+        "Scan targeted ranges of ports on an IP address",
+        "Implement timeout limits to skip closed ports quickly",
+        "Format results in a clean command line table"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-002",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Password Complexity Checker",
+      "summary": "Write a script that evaluates password strength using length and symbol checks.",
+      "tech": ["Python", "re"],
+      "deliverables": [
+        "Assess passwords using regex complexity rules",
+        "Check entries against a list of common passwords",
+        "Output descriptive strength ratings and warnings"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-003",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "File Hash Verifier",
+      "summary": "Build a tool verifying file integrity by generating and comparing hashes (MD5, SHA-256).",
+      "tech": ["Python", "hashlib"],
+      "deliverables": [
+        "Generate hashes for input files",
+        "Compare results against target hashes",
+        "Verify file modifications immediately"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-004",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Packet Analyzer",
+      "summary": "Capture and analyze network traffic using Wireshark to identify cleartext passwords.",
+      "tech": ["Wireshark", "PCAP analysis"],
+      "deliverables": [
+        "Filter packet logs using custom query strings",
+        "Reconstruct raw TCP streams to find login indicators",
+        "Highlight unsecured protocol usages (HTTP, FTP)"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-005",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Simple Encryptor/Decryptor",
+      "summary": "Create a file encryptor using cryptography packages to secure files.",
+      "tech": ["Python", "cryptography"],
+      "deliverables": [
+        "Encrypt files using AES symmetric keys",
+        "Decrypt files with correct matching key files",
+        "Handle missing key exceptions gracefully"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-006",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "Log Anomaly Finder",
+      "summary": "Analyze system login history to highlight suspicious activities.",
+      "tech": ["Python", "regex"],
+      "deliverables": [
+        "Parse syslog file contents to identify invalid login attempts",
+        "Flag multiple failed attempts from a single IP",
+        "Generate anomaly alert reports in text format"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-007",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p0",
+      "title": "MAC Address Faker",
+      "summary": "Write a script that changes network card MAC addresses on Linux machines.",
+      "tech": ["Python", "subprocess"],
+      "deliverables": [
+        "Generate valid random MAC address strings",
+        "Change adapter MAC properties using system commands",
+        "Verify network card changes in shell outputs"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-008",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Whois Lookup Utility",
+      "summary": "A DNS lookup tool querying domain registrant information.",
+      "tech": ["Python", "whois"],
+      "deliverables": [
+        "Fetch domain registration dates and nameservers",
+        "Parse output text into organized fields",
+        "Log target details to audit records"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-009",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "DNS Query Auditor",
+      "summary": "Query target domains to check DNS records (A, MX, TXT).",
+      "tech": ["Python", "dnspython"],
+      "deliverables": [
+        "Fetch DNS records for an input domain",
+        "Highlight insecure SPF or missing DMARC settings",
+        "Export DNS parameters in clean tabular layouts"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-010",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "SSL Certificate Checker",
+      "summary": "Query target URLs to inspect SSL certificate validity and expiration dates.",
+      "tech": ["Python", "ssl", "OpenSSL"],
+      "deliverables": [
+        "Establish secure connections to extract certificate payloads",
+        "Calculate the number of days remaining before certificates expire",
+        "Log warnings for expired or self-signed certs"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-011",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "File Integrity Monitor (FIM)",
+      "summary": "Build a background check script auditing changes in files.",
+      "tech": ["Python", "hashlib", "time"],
+      "deliverables": [
+        "Compute SHA-256 hashes for target directory files",
+        "Re-scan files periodically to flag changes",
+        "Log alerts detailing created, modified, or deleted files"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-012",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Network Host Mapper",
+      "summary": "Scan local subnets using ICMP pings to list active hosts.",
+      "tech": ["Python", "subprocess"],
+      "deliverables": [
+        "Ping IP ranges in parallel threads",
+        "Record and output responsive target hosts",
+        "Handle host timeouts to keep scans moving"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-013",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p1",
+      "title": "Base64 Converter Tool",
+      "summary": "A utility that encodes and decodes text using Base64.",
+      "tech": ["Python", "base64"],
+      "deliverables": [
+        "Convert input strings to base64 format",
+        "Decode base64 strings back to plain text",
+        "Handle invalid padding characters gracefully"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-014",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "XOR Cipher Playground",
+      "summary": "Encrypt messages using basic XOR key operations.",
+      "tech": ["Python"],
+      "deliverables": [
+        "XOR characters of a string against a secret key",
+        "Show how the same XOR operation decrypts the message",
+        "Print outputs in hex format"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-015",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "IP Geolocation Script",
+      "summary": "Query public APIs to map IP addresses to locations.",
+      "tech": ["Python", "requests"],
+      "deliverables": [
+        "Query free IP geolocator APIs",
+        "Extract location, ISP, and country metrics",
+        "Print results to console output"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-016",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Subdomain Enumerator",
+      "summary": "Find active subdomains by probing target lists using HTTP queries.",
+      "tech": ["Python", "requests"],
+      "deliverables": [
+        "Query domains using subdomains lists",
+        "Record and output URLs returning 200/302 codes",
+        "Filter out failed name resolutions"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-017",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "ARP Table Auditor",
+      "summary": "Scan local system ARP tables to identify duplicate entries.",
+      "tech": ["Python", "subprocess"],
+      "deliverables": [
+        "Parse system ARP tables from CLI output",
+        "Highlight IP entries pointing to duplicate MACs",
+        "Log warnings for potential ARP poisoning attempts"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-018",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "HTTP Header Inspector",
+      "summary": "Query target URLs to audit security headers (HSTS, CSP, X-Frame-Options).",
+      "tech": ["Python", "requests"],
+      "deliverables": [
+        "Query endpoints and capture response headers",
+        "Check for key security-related headers",
+        "Generate simple scorecards showing security gaps"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-019",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Secure File Eraser",
+      "summary": "Write a script that securely deletes files by overwriting data before deletion.",
+      "tech": ["Python", "os"],
+      "deliverables": [
+        "Overwrite files with random bytes multiple times",
+        "Truncate files to 0 bytes before deletion",
+        "Remove files completely from host directories"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-020",
+      "trackId": "cybersecurity",
+      "difficulty": "beginner",
+      "phaseId": "p2",
+      "title": "Local Group Policy Auditor",
+      "summary": "Check local OS configurations against security benchmarks.",
+      "tech": ["Windows PowerShell", "Security Checklists"],
+      "deliverables": [
+        "Query local password history and complexity settings",
+        "Check account lockout thresholds",
+        "Flag insecure default system options"
+      ],
+      "milestone": "System & Network Literacy"
+    },
+    {
+      "id": "proj-cy-021",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "OWASP Top 10 Scanner",
+      "summary": "Build a scanner testing target URLs for common OWASP vulnerabilities.",
+      "tech": ["Python", "requests"],
+      "deliverables": [
+        "Test target endpoints for directory traversal vulnerabilities",
+        "Check response headers for missing security controls",
+        "Log scanner actions and findings in Markdown reports"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-022",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "CSRF Vulnerability Testbed",
+      "summary": "Build a web app vulnerable to Cross-Site Request Forgery and implement CSRF token mitigation.",
+      "tech": ["HTML5", "Node.js", "Express"],
+      "deliverables": [
+        "Build routes accepting inputs without token verification",
+        "Build POC pages executing requests from a different origin",
+        "Implement CSRF token verification middleware to block attacks"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-023",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "SQL Injection Playground",
+      "summary": "Build a vulnerable database login page and demonstrate SQL injection.",
+      "tech": ["Node.js", "Express", "SQLite"],
+      "deliverables": [
+        "Concatenate raw query strings to show auth bypasses",
+        "Demonstrate input sanitization fixes",
+        "Implement parameterized queries using SQLite statements"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-024",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Custom Sniffer (Scapy)",
+      "summary": "A python sniffer utilizing Scapy to filter and log DNS traffic on a network.",
+      "tech": ["Python", "scapy"],
+      "deliverables": [
+        "Sniff network traffic on active adapters",
+        "Filter and extract DNS query fields",
+        "Print queried hosts in a live CLI monitor"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-025",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p3",
+      "title": "Brute-Force Simulator",
+      "summary": "Write a python script that tests password lists on a local mock login page.",
+      "tech": ["Python", "requests"],
+      "deliverables": [
+        "Send POST login requests sequentially from lists",
+        "Track response lengths to identify successful logins",
+        "Implement rate limits to avoid server crashes"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-026",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "SSH Login Monitor",
+      "summary": "A daemon checking SSH auth logs to alert on multiple failed attempts.",
+      "tech": ["Python", "Systemd"],
+      "deliverables": [
+        "Monitor Linux logs in real-time threads",
+        "Identify IP addresses with high failed attempt rates",
+        "Block flagged IPs using system firewall rules"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-027",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Vulnerability DB Parser",
+      "summary": "Parse CVE XML feeds to catalog vulnerabilities by keyword.",
+      "tech": ["Python", "ElementTree"],
+      "deliverables": [
+        "Download CVE feeds from official NVD portals",
+        "Search vulnerabilities by target keywords (e.g. Apache)",
+        "Log matching CVEs, severity, and descriptions"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-028",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "Static Code Security Scanner",
+      "summary": "Write a scanner inspecting code files for vulnerabilities (like hardcoded keys).",
+      "tech": ["Python", "Regex"],
+      "deliverables": [
+        "Scan files for common vulnerability indicators using regex",
+        "Flag insecure functions (like eval or exec)",
+        "Generate vulnerability audit reports detailing findings"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-029",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "IDS Log Parser",
+      "summary": "A tool compiling Snort logs to generate threat dashboards.",
+      "tech": ["Python", "Pandas"],
+      "deliverables": [
+        "Parse alert headers from Snort log files",
+        "Group alerts by source IP and signature type",
+        "Plot alert volume trends on command line bar charts"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-030",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p4",
+      "title": "JWT Tampering Lab",
+      "summary": "A mock web portal auditing token signatures and verify alg:none vulnerabilities.",
+      "tech": ["Node.js", "Express", "jsonwebtoken"],
+      "deliverables": [
+        "Build routes vulnerable to tampered signature parameters",
+        "Demonstrate authentication bypass using alg:none signatures",
+        "Implement secure token validation middleware"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-031",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Reverse Shell Simulator",
+      "summary": "A shell connector establishing local command control (run inside legal lab network).",
+      "tech": ["Python", "Sockets"],
+      "deliverables": [
+        "Listen for inbound network connections on ports",
+        "Execute host shell commands from socket inputs",
+        "Send stdout outputs back across the connection"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-032",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Host Hardening Script",
+      "summary": "Write a script that closes unused ports and disables default accounts.",
+      "tech": ["Bash", "Linux Security Tools"],
+      "deliverables": [
+        "Identify and close open network ports",
+        "Lock system default admin accounts",
+        "Establish secure SSH configurations"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-033",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Sensitive Data Exfiltration Test",
+      "summary": "Demonstrate data exfiltration via base64 encoded DNS queries in a lab.",
+      "tech": ["Python", "dns"],
+      "deliverables": [
+        "Convert local text payloads to base64 strings",
+        "Encode data blocks as subdomains in DNS requests",
+        "Listen on mock DNS servers to decode outputs"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-034",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Secure Key Exchange Demo",
+      "summary": "Implement Diffie-Hellman key exchanges in Python without external cryptographic dependencies.",
+      "tech": ["Python"],
+      "deliverables": [
+        "Generate public/private math coefficients",
+        "Compute shared keys across mock endpoints",
+        "Verify calculated keys match on both sides"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-035",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Cookie Security Auditor",
+      "summary": "Check website cookie configurations for Secure, HttpOnly, and SameSite attributes.",
+      "tech": ["Python", "requests"],
+      "deliverables": [
+        "Fetch cookies from target site responses",
+        "Verify HttpOnly and Secure flags are set",
+        "Highlight insecure cookie configs in reports"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-036",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Docker Container Auditor",
+      "summary": "Check local Docker configurations for root run privileges and exposed ports.",
+      "tech": ["Python", "Docker API"],
+      "deliverables": [
+        "Inspect container configurations for secure defaults",
+        "Verify containers are not running as root",
+        "Flag containers with unnecessary port mappings"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-037",
+      "trackId": "cybersecurity",
+      "difficulty": "intermediate",
+      "phaseId": "p5",
+      "title": "Active Directory Checker",
+      "summary": "Audit AD user password settings and check account privileges.",
+      "tech": ["PowerShell", "Active Directory Module"],
+      "deliverables": [
+        "Identify accounts with passwords set to never expire",
+        "List users with Domain Admin permissions",
+        "Flag inactive user accounts still enabled"
+      ],
+      "milestone": "Web Security & defensive Audits"
+    },
+    {
+      "id": "proj-cy-038",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "SIEM Dashboard Builder",
+      "summary": "Build a React dashboard parsing and plotting authentication logs from servers.",
+      "tech": ["React", "Tailwind CSS", "Recharts"],
+      "deliverables": [
+        "Parse log files into structured JSON objects",
+        "Render charts showing failed logins by IP",
+        "Filter results by time range and severity"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-039",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "SIEM Syslog Alert Engine",
+      "summary": "A daemon checking incoming logs and triggering alerts on anomalies.",
+      "tech": ["Node.js", "Express", "PostgreSQL"],
+      "deliverables": [
+        "Ingest and normalize diverse log formats (syslog, auth, kernel)",
+        "Trigger alerts when event counts exceed thresholds",
+        "Generate incident reports in markdown format"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-040",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Automated Threat Modeling Tool",
+      "summary": "Build a CLI tool that parses architecture metadata to output STRIDE threat summaries.",
+      "tech": ["Python", "argparse"],
+      "deliverables": [
+        "Parse system component mappings from YAML input configs",
+        "Apply STRIDE rules to identify potential threat vectors",
+        "Generate remediation checklists in markdown format"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-041",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Zero Trust Auth Simulator",
+      "summary": "A mock web API verifying authorization tokens, device postures, and IP ranges.",
+      "tech": ["Node.js", "Express", "jsonwebtoken"],
+      "deliverables": [
+        "Enforce token verification on every request",
+        "Evaluate device posture attributes before granting access",
+        "Restrict access to whitelist IP ranges"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-042",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Incident Response Playbook",
+      "summary": "A React portal detailing incident playbooks with checklists and tracking blocks.",
+      "tech": ["React", "Tailwind CSS"],
+      "deliverables": [
+        "Provide step-by-step checklists for security incidents",
+        "Track incident progress and log actions in local database",
+        "Export incident logs in markdown format"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-043",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Malware Sandbox Automator",
+      "summary": "Create a script that spawns sandbox VMs, executes files, and collects logs.",
+      "tech": ["Python", "VirtualBox API"],
+      "deliverables": [
+        "Spawn VMs from clean backup snapshot states",
+        "Execute target files and capture system log changes",
+        "Revert VMs to original clean snapshot states"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-044",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p6",
+      "title": "Intrusion Detection System",
+      "summary": "Analyze network traffic packets to flag signatures (like port scanning).",
+      "tech": ["Python", "scapy"],
+      "deliverables": [
+        "Sniff and parse network packets in real-time",
+        "Flag suspicious patterns (like consecutive pings to different ports)",
+        "Log alerts detailing source IP and threat type"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-045",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p7",
+      "title": "Cryptopals Crypto Solvers",
+      "summary": "Solve initial sets of Cryptopals Challenges (like cracking single-byte XOR).",
+      "tech": ["Python"],
+      "deliverables": [
+        "Decipher hex-encoded strings encrypted with XOR ciphers",
+        "Write decryption functions utilizing frequency analysis checks",
+        "Verify decrypted output strings match original texts"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-046",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p7",
+      "title": "Automated Firewall Controller",
+      "summary": "Audit log alerts to dynamically generate block rules in firewall tables.",
+      "tech": ["Python", "iptables"],
+      "deliverables": [
+        "Parse system logs to identify threat signatures",
+        "Add block rules to firewall tables for flagged IPs",
+        "Remove rules automatically after timeout intervals"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-047",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p7",
+      "title": "SOC Alert Aggregator",
+      "summary": "Audit multiple alerts logs to remove duplicate notifications.",
+      "tech": ["Python", "Pandas"],
+      "deliverables": [
+        "Import alert streams from multiple directories",
+        "Group duplicate notifications occurring within time bounds",
+        "Format aggregated alerts in clean tables"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-048",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p7",
+      "title": "IAM Privilege Auditor",
+      "summary": "Audit cloud user configurations to highlight overly permissive account settings.",
+      "tech": ["Python", "AWS SDK (boto3)"],
+      "deliverables": [
+        "Query IAM account configurations and permission mappings",
+        "Flag policies with wildcard permissions (*)",
+        "Highlight users with unused administrative permissions"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-049",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p7",
+      "title": "Legal Phishing Simulator",
+      "summary": "Build a portal for simulated phishing campaigns (to run inside legal, authorized networks).",
+      "tech": ["Node.js", "Express", "SQLite"],
+      "deliverables": [
+        "Generate and send email templates to target addresses",
+        "Track click metrics on mock phishing landing pages",
+        "Report campaign results in clean dashboards"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-cy-050",
+      "trackId": "cybersecurity",
+      "difficulty": "advanced",
+      "phaseId": "p7",
+      "title": "Memory Forensics Parser",
+      "summary": "Extract credentials and network connections from RAM dumps.",
+      "tech": ["Volatility Framework", "Forensics analysis"],
+      "deliverables": [
+        "Parse system process mappings from memory dumps",
+        "Extract active network socket properties",
+        "Flag malicious processes hiding in memory segments"
+      ],
+      "milestone": "Security Operations & Enterprise Defense"
+    },
+    {
+      "id": "proj-ft-001",
+      "trackId": "fitness",
+      "difficulty": "beginner",
+      "phaseId": "fit0",
+      "title": "Habit Consistency Streak Board",
+      "summary": "A simple checklist tracking daily consistency for hydration, mobility, and sleep goals.",
+      "tech": ["Markdown notes", "Checklist templates"],
+      "deliverables": [
+        "Implement daily checklist templates for wellness tasks",
+        "Log completion parameters in running text entries",
+        "Write weekly summaries evaluating consistency scores"
+      ],
+      "milestone": "Consistency Baseline"
+    },
+    {
+      "id": "proj-ft-002",
+      "trackId": "fitness",
+      "difficulty": "beginner",
+      "phaseId": "fit0",
+      "title": "Sleep & Recovery Readiness Log",
+      "summary": "Log daily fatigue, sleep hours, and muscle soreness metrics to optimize recovery and study energy.",
+      "tech": ["Spreadsheet", "Charts"],
+      "deliverables": [
+        "Record sleep duration, bedtime, and wake times",
+        "Assess muscle soreness on a 1-5 scale daily",
+        "Correlate sleep quality with daily energy levels"
+      ],
+      "milestone": "Consistency Baseline"
+    },
+    {
+      "id": "proj-ft-003",
+      "trackId": "fitness",
+      "difficulty": "beginner",
+      "phaseId": "fit1",
+      "title": "PPL Weekly Rhythm Tracker",
+      "summary": "Track your weekly Push, Pull, Legs splits to build a steady, repeating training frequency.",
+      "tech": ["Spreadsheet"],
+      "deliverables": [
+        "Log Push, Pull, and Legs workout completion weekly",
+        "Track total active minutes per session",
+        "Ensure consistent weekly frequency without skipping categories"
+      ],
+      "milestone": "Structured Progress"
+    },
+    {
+      "id": "proj-ft-004",
+      "trackId": "fitness",
+      "difficulty": "beginner",
+      "phaseId": "fit1",
+      "title": "Cardio Engine Builder",
+      "summary": "Log Zone 2 cardiovascular sessions to build aerobic endurance and support learning stamina.",
+      "tech": ["Spreadsheet"],
+      "deliverables": [
+        "Log cardiovascular sessions (minutes, type, intensity)",
+        "Target steady Zone 2 effort (ability to hold a conversation)",
+        "Track resting heart rate weekly trends"
+      ],
+      "milestone": "Structured Progress"
+    },
+    {
+      "id": "proj-ft-005",
+      "trackId": "fitness",
+      "difficulty": "intermediate",
+      "phaseId": "fit2",
+      "title": "Progressive Overload Journal",
+      "summary": "A spreadsheet tracking weights, sets, and repetitions to ensure progressive performance gains.",
+      "tech": ["Spreadsheet Formulas", "Charts"],
+      "deliverables": [
+        "Analyze previous week performance to set new targets",
+        "Plan increments for weights or repetitions",
+        "Highlight personal records on completion"
+      ],
+      "milestone": "Structured Progress"
+    },
+    {
+      "id": "proj-ft-006",
+      "trackId": "fitness",
+      "difficulty": "intermediate",
+      "phaseId": "fit2",
+      "title": "Strategic Deload Planner",
+      "summary": "Schedule deload intervals to manage training fatigue, prevent elbow tendonitis, and promote recovery.",
+      "tech": ["Spreadsheet"],
+      "deliverables": [
+        "Plan deload cycles based on volume trends",
+        "Reduce set volumes by 50% during deload weeks",
+        "Monitor baseline strength recovery post-deload"
+      ],
+      "milestone": "Sustainable Health Systems"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "snippets": [
+    {
+      "id": "html-form",
+      "trackId": "fullstack",
+      "title": "Accessible HTML Form",
+      "language": "html",
+      "code": "<form>\\n  <label for=\"email\">Email</label>\\n  <input id=\"email\" name=\"email\" type=\"email\" autocomplete=\"email\" required>\\n  <button type=\"submit\">Join</button>\\n</form>"
+    },
+    {
+      "id": "css-grid",
+      "trackId": "fullstack",
+      "title": "Responsive CSS Grid",
+      "language": "css",
+      "code": ".grid {\\n  display: grid;\\n  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\\n  gap: 16px;\\n}"
+    },
+    {
+      "id": "python-functions",
+      "trackId": "ai-ml",
+      "title": "Python Function Practice",
+      "language": "python",
+      "code": "def total_marks(scores):\\n    return sum(scores)\\n\\nprint(total_marks([8, 9, 10]))"
+    },
+    {
+      "id": "js-fetch",
+      "trackId": "fullstack",
+      "title": "Fetch JSON Safely",
+      "language": "js",
+      "code": "async function loadUser(id) {\\n  const res = await fetch(`/api/users/${id}`);\\n  if (!res.ok) throw new Error('Request failed');\\n  return res.json();\\n}"
+    },
+    {
+      "id": "js-debounce",
+      "trackId": "fullstack",
+      "title": "Tiny Debounce",
+      "language": "js",
+      "code": "function debounce(fn, delay = 250) {\\n  let timer;\\n  return (...args) => {\\n    clearTimeout(timer);\\n    timer = setTimeout(() => fn(...args), delay);\\n  };\\n}"
+    },
+    {
+      "id": "git-first-push",
+      "trackId": "fullstack",
+      "title": "First GitHub Push",
+      "language": "bash",
+      "code": "git init\\ngit add .\\ngit commit -m \"Initial commit\"\\ngit branch -M main\\ngit remote add origin https://github.com/YOU/REPO.git\\ngit push -u origin main"
+    },
+    {
+      "id": "react-state",
+      "trackId": "fullstack",
+      "title": "React State",
+      "language": "jsx",
+      "code": "import { useState } from 'react';\\n\\nexport function Counter() {\\n  const [count, setCount] = useState(0);\\n  return <button onClick={() => setCount(count + 1)}>{count}</button>;\\n}"
+    },
+    {
+      "id": "express-route",
+      "trackId": "fullstack",
+      "title": "Express Route",
+      "language": "js",
+      "code": "app.get('/api/health', (req, res) => {\\n  res.json({ ok: true, time: new Date().toISOString() });\\n});"
+    },
+    {
+      "id": "sql-join",
+      "trackId": "fullstack",
+      "title": "SQL Join",
+      "language": "sql",
+      "code": "SELECT posts.title, users.name\\nFROM posts\\nJOIN users ON users.id = posts.user_id\\nWHERE posts.published = true;"
+    },
+    {
+      "id": "ts-api-type",
+      "trackId": "fullstack",
+      "title": "Typed API Response",
+      "language": "ts",
+      "code": "type User = { id: string; name: string };\\n\\nasync function getUser(id: string): Promise<User> {\\n  const res = await fetch(`/api/users/${id}`);\\n  return res.json();\\n}"
+    },
+    {
+      "id": "next-loading",
+      "trackId": "fullstack",
+      "title": "Next.js Loading State",
+      "language": "tsx",
+      "code": "export default function Loading() {\\n  return <p aria-live=\"polite\">Loading projects...</p>;\\n}"
+    },
+    {
+      "id": "readme-template",
+      "trackId": "fullstack",
+      "title": "Project README Skeleton",
+      "language": "md",
+      "code": "# Project Name\\n\\n## Problem\\nWhat this app solves.\\n\\n## Stack\\nHTML, CSS, JavaScript, React, Node, etc.\\n\\n## Links\\n- Live: https://example.com\\n- Repo: https://github.com/you/repo"
+    },
+    {
+      "id": "sklearn-pipeline",
+      "trackId": "ai-ml",
+      "title": "Scikit-learn Pipeline",
+      "language": "python",
+      "code": "from sklearn.pipeline import make_pipeline\\nfrom sklearn.preprocessing import StandardScaler\\nfrom sklearn.linear_model import LogisticRegression\\n\\nmodel = make_pipeline(StandardScaler(), LogisticRegression())\\nmodel.fit(X_train, y_train)\\nprint(model.score(X_valid, y_valid))"
+    },
+    {
+      "id": "security-header-check",
+      "trackId": "cybersecurity",
+      "title": "Safe Header Check",
+      "language": "python",
+      "code": "import requests\\n\\nurl = 'https://example.com'\\nresponse = requests.get(url, timeout=5)\\nfor name in ['Content-Security-Policy', 'Strict-Transport-Security']:\\n    print(name, response.headers.get(name, 'missing'))"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "achievements": [
+    {
+      "id": "first-session",
+      "title": "First Focus Session",
+      "description": "Logged your first study session.",
+      "metric": "sessions",
+      "target": 1
+    },
+    {
+      "id": "five-sessions",
+      "title": "Starter Pack",
+      "description": "Logged 5 focus study sessions.",
+      "metric": "sessions",
+      "target": 5
+    },
+    {
+      "id": "serious-learner",
+      "title": "Serious Learner",
+      "description": "Logged 25 focus study sessions.",
+      "metric": "sessions",
+      "target": 25
+    },
+    {
+      "id": "flow-standard",
+      "title": "Flow State Standard",
+      "description": "Logged 50 focus study sessions.",
+      "metric": "sessions",
+      "target": 50
+    },
+    {
+      "id": "century-log",
+      "title": "Century Log",
+      "description": "Logged 100 focus study sessions.",
+      "metric": "sessions",
+      "target": 100
+    },
+    {
+      "id": "roadmap-engine",
+      "title": "Roadmap Engine",
+      "description": "Logged 200 focus study sessions.",
+      "metric": "sessions",
+      "target": 200
+    },
+    {
+      "id": "three-day-streak",
+      "title": "Three-Day Rhythm",
+      "description": "Studied on 3 consecutive days.",
+      "metric": "streak",
+      "target": 3
+    },
+    {
+      "id": "weekly-habit",
+      "title": "Weekly Habit",
+      "description": "Studied on 7 consecutive days.",
+      "metric": "streak",
+      "target": 7
+    },
+    {
+      "id": "fortnight-focus",
+      "title": "Fortnight of Focus",
+      "description": "Studied on 14 consecutive days.",
+      "metric": "streak",
+      "target": 14
+    },
+    {
+      "id": "consistent-mastery",
+      "title": "Consistent Mastery",
+      "description": "Studied on 30 consecutive days.",
+      "metric": "streak",
+      "target": 30
+    },
+    {
+      "id": "quarterly-devotee",
+      "title": "Quarterly Devotee",
+      "description": "Studied on 90 consecutive days.",
+      "metric": "streak",
+      "target": 90
+    },
+    {
+      "id": "first-hour",
+      "title": "First Hour",
+      "description": "Logged 1 total hour of study time.",
+      "metric": "sessionsHours",
+      "target": 1
+    },
+    {
+      "id": "deep-work-foundation",
+      "title": "Deep Work Foundation",
+      "description": "Logged 10 total hours of study time.",
+      "metric": "sessionsHours",
+      "target": 10
+    },
+    {
+      "id": "competence-unlocked",
+      "title": "Competence Unlocked",
+      "description": "Logged 50 total hours of study time.",
+      "metric": "sessionsHours",
+      "target": 50
+    },
+    {
+      "id": "veteran-builder",
+      "title": "Veteran Builder",
+      "description": "Logged 100 total hours of study time.",
+      "metric": "sessionsHours",
+      "target": 100
+    },
+    {
+      "id": "mastery-horizon",
+      "title": "Mastery Horizon",
+      "description": "Logged 250 total hours of study time.",
+      "metric": "sessionsHours",
+      "target": 250
+    },
+    {
+      "id": "first-project",
+      "title": "First Project Entry",
+      "description": "Added a project with a repo or live URL.",
+      "metric": "trackedProjects",
+      "target": 1
+    },
+    {
+      "id": "three-project-core",
+      "title": "Three-Project Core",
+      "description": "Tracked 3 portfolio projects (your core target!).",
+      "metric": "trackedProjects",
+      "target": 3
+    },
+    {
+      "id": "active-portfolio",
+      "title": "Active Portfolio",
+      "description": "Tracked 5 portfolio projects.",
+      "metric": "trackedProjects",
+      "target": 5
+    },
+    {
+      "id": "deployment-proof",
+      "title": "Live Proof",
+      "description": "Tracked a deployed project.",
+      "metric": "deployments",
+      "target": 1
+    },
+    {
+      "id": "distributed-proof",
+      "title": "Distributed Proof",
+      "description": "Tracked 3 deployed projects.",
+      "metric": "deployments",
+      "target": 3
+    },
+    {
+      "id": "starter-steps",
+      "title": "Starter Steps",
+      "description": "Completed at least 10% of roadmap phases.",
+      "metric": "roadmapPercent",
+      "target": 10
+    },
+    {
+      "id": "quarter-roadmap",
+      "title": "Roadmap Quarter",
+      "description": "Completed at least 25% of roadmap phases.",
+      "metric": "roadmapPercent",
+      "target": 25
+    },
+    {
+      "id": "halfway-marker",
+      "title": "Halfway Marker",
+      "description": "Completed at least 50% of roadmap phases.",
+      "metric": "roadmapPercent",
+      "target": 50
+    },
+    {
+      "id": "specialization-horizon",
+      "title": "Specialization Horizon",
+      "description": "Completed at least 75% of roadmap phases.",
+      "metric": "roadmapPercent",
+      "target": 75
+    },
+    {
+      "id": "roadmap-completed",
+      "title": "Roadmap Completed",
+      "description": "Completed 100% of all roadmap phases.",
+      "metric": "roadmapPercent",
+      "target": 100
+    }
+  ]
+}

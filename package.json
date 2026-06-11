@@ -1,0 +1,10 @@
+{
+  "name": "fullstack-roadmap-pwa",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/smoke-test.mjs",
+    "dev": "python -m http.server 4500"
+  }
+}
